@@ -1,0 +1,81 @@
+{\rtf1\ansi\ansicpg1252\cocoartf2822
+\cocoatextscaling0\cocoaplatform0{\fonttbl\f0\fswiss\fcharset0 Helvetica;}
+{\colortbl;\red255\green255\blue255;}
+{\*\expandedcolortbl;;}
+\margl1440\margr1440\vieww16900\viewh16160\viewkind0
+\pard\tx720\tx1440\tx2160\tx2880\tx3600\tx4320\tx5040\tx5760\tx6480\tx7200\tx7920\tx8640\pardirnatural\partightenfactor0
+
+\f0\fs24 \cf0 <section class="rt-17" aria-labelledby="rt-17-title">\
+  <h2 class="rt-17__sr" id="rt-17-title">Nineties personal homepage guestbook</h2>\
+\
+  <div class="rt-17__theme">\
+    <input class="rt-17__theme-input" type="checkbox" id="rt-17-theme">\
+    <label class="rt-17__theme-label" for="rt-17-theme">\
+      <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="8" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M12 4a8 8 0 0 0 0 16Z" fill="currentColor"/></svg>\
+      <span class="rt-17__sr">Toggle dark ground</span>\
+    </label>\
+  </div>\
+\
+  <div class="rt-17__stage">\
+    <header class="rt-17__masthead">\
+      <h3 class="rt-17__h">Dave&rsquo;s Homepage</h3>\
+      <p class="rt-17__tag">~ under construction since 1997 ~</p>\
+    </header>\
+\
+    <div class="rt-17__grid">\
+      <article class="rt-17__panel" aria-labelledby="rt-17-gb">\
+        <h4 class="rt-17__panel-h" id="rt-17-gb">Sign my guestbook</h4>\
+        <ol class="rt-17__entries">\
+          <li class="rt-17__entry">\
+            <span class="rt-17__av" aria-hidden="true">AC</span>\
+            <div class="rt-17__entry-b">\
+              <p class="rt-17__entry-m"><b>Alex Chen</b> &middot; 14 Nov 1997 &middot; Manchester</p>\
+              <p class="rt-17__entry-t">Great page! Love the MIDI. Come see my Star Trek shrine sometime.</p>\
+            </div>\
+          </li>\
+          <li class="rt-17__entry">\
+            <span class="rt-17__av" aria-hidden="true">PS</span>\
+            <div class="rt-17__entry-b">\
+              <p class="rt-17__entry-m"><b>Priya Sharma</b> &middot; 2 Dec 1997 &middot; Leeds</p>\
+              <p class="rt-17__entry-t">Added you to the ring. The tiled background is a bold choice and I respect it.</p>\
+            </div>\
+          </li>\
+          <li class="rt-17__entry">\
+            <span class="rt-17__av" aria-hidden="true">JL</span>\
+            <div class="rt-17__entry-b">\
+              <p class="rt-17__entry-m"><b>Jordan Lee</b> &middot; 19 Jan 1998 &middot; Bristol</p>\
+              <p class="rt-17__entry-t">Your links page is the best on the web. Signed, a fellow traveller.</p>\
+            </div>\
+          </li>\
+        </ol>\
+        <p class="rt-17__note">Entries are a real ordered list. No table, no spacer image, no <code>&lt;font&gt;</code> anywhere in this widget.</p>\
+      </article>\
+\
+      <aside class="rt-17__side">\
+        <div class="rt-17__panel rt-17__panel--tight">\
+          <h4 class="rt-17__panel-h">Visitors</h4>\
+          <div class="rt-17__counter" role="img" aria-label="Visitor count: 0 0 4 2 1 8 7">\
+            <span>0</span><span>0</span><span>4</span><span>2</span><span>1</span><span>8</span><span>7</span>\
+          </div>\
+          <p class="rt-17__counter-c">since 12 August 1997</p>\
+        </div>\
+\
+        <nav class="rt-17__panel rt-17__panel--tight" aria-labelledby="rt-17-ring">\
+          <h4 class="rt-17__panel-h" id="rt-17-ring">The Retro Web Ring</h4>\
+          <ul class="rt-17__ring">\
+            <li><button class="rt-17__ringbtn" type="button">&#171; Prev</button></li>\
+            <li><button class="rt-17__ringbtn" type="button">Random</button></li>\
+            <li><button class="rt-17__ringbtn" type="button">List</button></li>\
+            <li><button class="rt-17__ringbtn" type="button">Next &#187;</button></li>\
+          </ul>\
+        </nav>\
+\
+        <div class="rt-17__panel rt-17__panel--tight">\
+          <h4 class="rt-17__panel-h">Best viewed in</h4>\
+          <p class="rt-17__badge">800 &times; 600 &middot; 256 colours</p>\
+          <p class="rt-17__counter-c">The badge pulses on a two second cycle and stops under reduced motion. The era flashed it; that is the one thing not worth reproducing.</p>\
+        </div>\
+      </aside>\
+    </div>\
+  </div>\
+</section>}
